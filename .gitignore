@@ -1,2 +1,4 @@
 # Personal backups
 *-backup.ps1
+# Generated diagnostic reports
+reports/*.txt
